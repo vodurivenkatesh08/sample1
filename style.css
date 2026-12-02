@@ -1,0 +1,27 @@
+.head{
+    color: rgb(232, 10, 106);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.para{
+    display: flex;
+    color: chartreuse;
+    text-align: center;
+    justify-content: center;
+
+}
+.button{
+    color: deeppink;
+    background-color: limegreen;
+
+}
+.heading{
+    text-align: center;
+}
+.image{
+    width: 300px;
+    max-width: 100%;
+    display: block;
+    height: auto;
+    object-fit: cover;
+    margin: 0 auto;
+}
